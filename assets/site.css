@@ -1,0 +1,75 @@
+@font-face{font-family:Nunito;font-style:normal;font-weight:400 900;font-display:swap;src:url(nunito-latin.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#08080F;--bg2:#17172A;--ink:#fff;--ink2:rgba(255,255,255,.72);--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.11);--lv:#AD99FF;--grad:linear-gradient(135deg,#FF7845,#FF3D82 50%,#7D5EFF)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,ui-rounded,"SF Pro Rounded",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--lv)}
+a:focus-visible,button:focus-visible{outline:3px solid #FF3D82;outline-offset:3px;border-radius:8px}
+img{max-width:100%}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:900;letter-spacing:-.01em}
+h1{font-size:clamp(40px,7vw,76px)}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:12px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}
+.in{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,8vw,104px)}
+.muted{color:var(--ink2)}
+header.top{position:sticky;top:0;z-index:9;background:rgba(8,8,15,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:900;font-size:25px;letter-spacing:-.02em}
+.logo img{width:32px;height:32px}
+header nav{display:flex;gap:4px}
+header nav a{color:var(--ink2);text-decoration:none;font-weight:700;font-size:15px;padding:9px 12px;border-radius:99px}
+header nav a:hover{color:#fff;background:var(--card)}
+@media(max-width:560px){header nav a.opt{display:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--grad);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 12px 34px rgba(255,61,130,.35)}
+.btn.ghost{background:var(--card);border:1px solid var(--line);box-shadow:none}
+.hero{background:radial-gradient(60% 70% at 85% 0%,rgba(255,61,130,.26),transparent 70%),radial-gradient(50% 60% at 0% 70%,rgba(125,94,255,.22),transparent 70%),linear-gradient(#17172A,#08080F)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;min-height:min(82vh,700px)}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--ink2);margin:20px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.soon{font-size:15px;color:var(--ink2)}
+.phone{justify-self:center;width:min(100%,330px);aspect-ratio:9/17;border-radius:46px;background:linear-gradient(#17172A,#08080F);border:8px solid #0B0B12;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08),0 0 120px rgba(255,61,130,.22);padding:26px 16px;position:relative;overflow:hidden}
+.phone .t{font-weight:900;font-size:30px;margin:8px 4px 4px}
+.phone .s{color:var(--ink2);font-size:14px;margin:0 4px 14px}
+.c{border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.11);padding:12px 13px;margin-bottom:9px;font-size:14.5px;display:flex;gap:10px;align-items:center}
+.c i{width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.5);flex:none}
+.c i.ok{border:0;background:#30D158}
+.c span{color:var(--ink2);margin-left:auto;font-size:13px;white-space:nowrap}
+.rec{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);white-space:nowrap}
+.rec .btn{min-height:48px;font-size:16px}
+.rec img{width:24px;height:24px;flex:none}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.step{border-radius:26px;background:var(--card);border:1px solid var(--line);padding:18px 22px 24px}
+.step img{width:100%;max-width:260px;display:block;margin:0 auto 6px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+.f{border-radius:22px;background:var(--card);border:1px solid var(--line);padding:20px 22px}
+.f p{margin:0;color:var(--ink2)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.list{display:grid;gap:10px;margin-top:18px}
+.list div{display:flex;gap:12px;align-items:flex-start}
+.list b.dot{flex:none;width:26px;height:26px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:14px;margin-top:2px}
+.alt{background:#0E0E1A}
+.final{text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(255,61,130,.25),transparent 70%),#0E0E1A}
+.final p{margin-inline:auto}
+.final img.m{width:84px;margin-bottom:14px}
+footer{border-top:1px solid var(--line);padding-block:30px;font-size:15px;color:var(--ink2)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer a{color:var(--ink2);text-decoration:none}
+footer a:hover{color:#fff}
+.doc{max-width:760px}
+.doc h1{font-size:clamp(30px,5vw,52px);margin-bottom:18px;overflow-wrap:anywhere;hyphens:auto}
+.doc h2{font-size:24px;margin:34px 0 8px}
+.doc table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 14px}
+.doc th,.doc td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.doc .scroll{overflow-x:auto}
+.doc ul{padding-left:20px;max-width:62ch}
+.doc li{margin-bottom:6px}
+.note{border-radius:16px;padding:14px 16px;background:rgba(255,120,69,.12);border:1px solid rgba(255,120,69,.35);color:#FF9E73;font-size:15px;margin-bottom:24px}
+details{border-radius:18px;background:var(--card);border:1px solid var(--line);padding:4px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:800;padding:14px 0;min-height:44px}
+details p{color:var(--ink2)}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr;min-height:0;padding-top:20px}.steps{grid-template-columns:1fr}.split{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.phone{animation:f 7s ease-in-out infinite}@keyframes f{50%{transform:translateY(-10px)}}}

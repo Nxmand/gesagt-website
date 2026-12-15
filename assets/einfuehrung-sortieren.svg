@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <defs>
+    <radialGradient id="glow" cx="120" cy="96" r="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF3D82" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#7D5EFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7D5EFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="120" cy="158" r="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="front" x1="36" y1="90" x2="204" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF7845"/>
+      <stop offset="0.5" stop-color="#FF3D82"/>
+      <stop offset="1" stop-color="#7D5EFF"/>
+    </linearGradient>
+    <linearGradient id="slot" x1="0" y1="100" x2="0" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#241A4A"/>
+      <stop offset="1" stop-color="#3A1E52"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="50" y1="24" x2="190" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4DCFF"/>
+    </linearGradient>
+  </defs>
+  <!-- Bühne -->
+  <ellipse cx="120" cy="96" rx="104" ry="84" fill="url(#glow)"/>
+  <ellipse cx="120" cy="158" rx="84" ry="10" fill="url(#shadow)"/>
+  <!-- Brett mit drei Spalten -->
+  <rect x="36" y="90" width="168" height="60" rx="14" fill="#3A1E52" transform="translate(0 7)"/>
+  <rect x="36" y="90" width="168" height="60" rx="14" fill="url(#front)"/>
+  <path d="M50 90 H190 Q204 90 204 98 H36 Q36 90 50 90 Z" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="46" y="100" width="44" height="42" rx="8" fill="url(#slot)" opacity="0.9"/>
+  <rect x="98" y="100" width="44" height="42" rx="8" fill="url(#slot)" opacity="0.9"/>
+  <rect x="150" y="100" width="44" height="42" rx="8" fill="url(#slot)" opacity="0.9"/>
+  <rect x="52" y="105" width="32" height="7" rx="3.5" fill="#FF7845"/>
+  <rect x="104" y="105" width="32" height="7" rx="3.5" fill="#59B8FF"/>
+  <rect x="156" y="105" width="32" height="7" rx="3.5" fill="#7D5EFF"/>
+  <path d="M54 120 H74 M54 130 H66 M106 120 H126 M106 130 H118 M158 120 H178 M158 130 H170" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.18"/>
+  <!-- Bewegungslinien -->
+  <path d="M58 16 V26 M114 6 V14 M180 16 V26" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <!-- Karten fliegen hinein -->
+  <g transform="translate(68 62) scale(1.2) rotate(-12) translate(-68 -62)">
+    <rect x="53" y="42" width="30" height="38" rx="7" fill="#1A1830" opacity="0.35" transform="translate(3 5)"/>
+    <rect x="53" y="42" width="30" height="38" rx="7" fill="url(#paper)"/>
+    <path d="M60 52 H76" stroke="#FF7845" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M60 62 H76 M60 70 H70" stroke="#AD99FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g transform="translate(120 52) scale(1.2) rotate(4) translate(-120 -50)">
+    <rect x="105" y="30" width="30" height="38" rx="7" fill="#1A1830" opacity="0.35" transform="translate(3 5)"/>
+    <rect x="105" y="30" width="30" height="38" rx="7" fill="url(#paper)"/>
+    <path d="M112 40 H128" stroke="#59B8FF" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M112 50 H128 M112 58 H122" stroke="#AD99FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g transform="translate(172 62) scale(1.2) rotate(12) translate(-172 -62)">
+    <rect x="157" y="42" width="30" height="38" rx="7" fill="#1A1830" opacity="0.35" transform="translate(3 5)"/>
+    <rect x="157" y="42" width="30" height="38" rx="7" fill="url(#paper)"/>
+    <path d="M164 52 H180" stroke="#7D5EFF" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M164 62 H180 M164 70 H174" stroke="#AD99FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- Akzente -->
+  <path d="M208 52 Q210 62 220 64 Q210 66 208 76 Q206 66 196 64 Q206 62 208 52 Z" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="30" cy="70" r="4" fill="#AD99FF"/>
+  <circle cx="146" cy="16" r="3" fill="#FF7845"/>
+</svg>

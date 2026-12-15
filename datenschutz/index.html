@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz – Gesagt</title>
+<meta name="description" content="Datenschutz – Gesagt">
+<meta name="theme-color" content="#08080F">
+<meta property="og:title" content="Datenschutz – Gesagt">
+<meta property="og:description" content="Datenschutz – Gesagt">
+<meta property="og:image" content="../assets/icon-512.png">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href="../"><img src="../assets/bildmarke.svg" alt="">gesagt</a>
+  <nav aria-label="Hauptmenü"><a class="opt" href="../#so-gehts">So geht’s</a><a class="opt" href="../#daten">Deine Daten</a><a href="../hilfe/">Hilfe</a></nav>
+</div></header>
+<main class="band"><div class="in doc">
+<h1>Datenschutzerklärung für die App „Gesagt“</h1>
+<h2>1. Verantwortlicher</h2>
+<p>Lenard Kaufmann<br>Eilenburger Straße 6<br>04425 Taucha<br>E-Mail: lenwood816@gmail.com</p>
+<h2>2. Kurz gesagt</h2>
+<p>Gesagt arbeitet auf deinem iPhone. Ohne Konto betreiben wir für dich keinen Server und speichern nichts von dir. Meldest du dich an, um die KI ohne eigenen Schlüssel zu nutzen, gilt Abschnitt 6: Dann laufen deine Texte über unseren Server in Frankfurt zu Claude in der EU und werden dort nicht gespeichert. Wir werten nicht aus, wie du die App nutzt. Es gibt keine Werbung und kein Tracking.</p>
+<h2>3. Was auf deinem iPhone bleibt</h2>
+<ul>
+<li><b>Tonaufnahmen</b> werden auf dem iPhone gespeichert und dort in Text umgewandelt (Spracherkennung von Apple, nur auf dem Gerät). Der Ton verlässt das iPhone nicht, außer du richtest eine Sicherung ein (Abschnitt 5).</li>
+<li><b>Board, Verlauf, Bilder und Einstellungen</b> liegen im Speicher der App auf deinem iPhone.</li>
+<li><b>Sprechererkennung bei Meetings:</b> Die App erkennt auf dem iPhone, wer wann spricht, und merkt sich dafür je benannter Person einen Stimmvektor (eine Zahlenreihe, aus der sich keine Aufnahme zurückgewinnen lässt). Er bleibt auf dem Gerät, geht nicht an die KI und nicht in die Sicherung. Die Erkennungsmodelle lädt die App beim ersten Meeting einmalig herunter, ohne dabei Daten von dir zu senden. Du kannst die Erkennung in den Einstellungen abschalten und gespeicherte Stimmen löschen.</li>
+<li><b>Kalender und Kontakte</b> liest die App nur, wenn du es erlaubst, und nur auf dem Gerät: Termine, um freie Zeiten zu finden und Plan-Blöcke einzutragen; Kontakte, wenn du für eine Nachricht eine Person auswählst.</li>
+<li><b>Schlüssel</b> für Claude und Trello liegen im Schlüsselbund des iPhones.</li>
+</ul>
+<h2>4. Was die App an Dritte schickt</h2>
+<p>Nur, wenn du die jeweilige Funktion nutzt und dafür deinen eigenen Zugang eingetragen hast:</p>
+<div class="scroll"><table><thead><tr><th>Dienst</th><th>Was</th><th>Wozu</th><th>Anbieter</th></tr></thead><tbody><tr><td>Claude (KI)</td><td>Text deiner Aufnahmen und Karten, keine Tonaufnahmen</td><td>Sortieren, Titel finden, Pläne und Entwürfe</td><td>Anthropic PBC, USA</td></tr><tr><td>Trello (optional)</td><td>Karten, die auf dein Board sollen</td><td>Abgleich mit deinem Trello-Board</td><td>Atlassian, USA</td></tr></tbody></table></div>
+<p>Die Übertragung geschieht direkt von deinem iPhone mit deinem eigenen Schlüssel. Es gelten die Datenschutzbestimmungen dieser Anbieter: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>, <a href="https://www.atlassian.com/legal/privacy-policy">atlassian.com/legal/privacy-policy</a>. Bei Anbietern in den USA erfolgt die Übermittlung auf Grundlage des EU-US Data Privacy Framework bzw. von Standardvertragsklauseln.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (du nutzt die Funktion, die das erfordert).</p>
+<h2>5. Sicherung in iCloud Drive (optional)</h2>
+<p>Wählst du in den Einstellungen einen Ordner in iCloud Drive, kopiert die App Board, Verlauf, Tonaufnahmen und Bilder dorthin. Die Speicherung übernimmt Apple im Rahmen deines iCloud-Kontos. Empfehlung: in den iPhone-Einstellungen den „Erweiterten Datenschutz für iCloud“ einschalten, dann ist der Ordner Ende-zu-Ende verschlüsselt.</p>
+<h2>6. Konto und KI über den Gesagt-Server (EU)</h2>
+<p>Gilt nur, wenn du dich in der App anmeldest (Einstellungen → Mehrere Nutzer) und „KI über Gesagt-Server (EU)“ nutzt. In der Beta über TestFlight ist das der Normalfall.</p>
+<ul>
+<li><b>Konto:</b> Wir speichern deine E-Mail-Adresse und eine Konto-ID bei Supabase (Supabase Inc., Rechenzentrum Frankfurt am Main, EU). Die Anmeldung läuft per Code an deine E-Mail; den Versand übernimmt Google (Gmail, Google Ireland Ltd.).</li>
+<li><b>KI:</b> Bevor zum ersten Mal Text an die KI geht, fragt die App nach deiner Zustimmung. Danach schickt die App den Text der Aufnahme bzw. Karte an unsere Server-Funktion in Frankfurt. Sie leitet ihn an Claude von Anthropic weiter, betrieben von Amazon Web Services (Amazon Bedrock) ausschließlich in EU-Rechenzentren, und gibt die Antwort an dein iPhone zurück. Weder wir noch AWS speichern den Text oder die Antwort; Anthropic erhält die Daten nicht und sie werden nicht zum Training verwendet. Tonaufnahmen werden nie übertragen. Als „vertraulich“ markierte Karten gehen nie an die KI.</li>
+<li><b>Kontingent:</b> Je Person und Monat speichern wir nur die Zahl der KI-Anfragen und deren Kosten, damit das Kontingent eingehalten wird.</li>
+<li><b>Auftragsverarbeitung:</b> Mit Supabase und AWS bestehen Verträge zur Auftragsverarbeitung (Art. 28 DSGVO).</li>
+<li><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion) und deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit unter Einstellungen → KI widerrufen kannst.</li>
+<li><b>Löschen:</b> Unter Einstellungen → Konto → „Konto löschen“ löschst du dein Konto sofort und endgültig: E-Mail-Adresse, Profil, Verbrauchszahlen und Bereiche, die du mit niemandem teilst. Gemeinsame Bereiche bleiben für die anderen Mitglieder erhalten, dein Name wird dort entfernt. Alternativ genügt eine Nachricht an lenwood816@gmail.com.</li>
+<li><b>Beta über TestFlight:</b> Apple stellt uns Gerätetyp, iOS-Version, Absturzberichte und dein Feedback samt Bildschirmfotos zur Verfügung, wenn du sie über TestFlight sendest.</li>
+<li><b>Gemeinsame Bereiche:</b> Teilst du Karten mit anderen, liegen sie verschlüsselt bei Supabase in Frankfurt.</li>
+</ul>
+<h2>7. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Ohne Konto speichern wir selbst keine Daten von dir; du löschst alles, indem du die App löschst und gegebenenfalls den Sicherungsordner in iCloud Drive entfernst. Mit Konto löschst du deine Daten bei uns über „Konto löschen“ (Abschnitt 6). Für Daten bei Anthropic oder Trello wende dich an diese Anbieter.</p>
+<h2>8. Änderungen</h2>
+<p>Ändert sich, was die App mit Daten macht, passen wir diese Erklärung an. Stand: 15.12.2026</p>
+</div></main>
+<footer><div class="in">
+  <span>© 2026 Gesagt</span>
+  <nav aria-label="Rechtliches"><a href="../hilfe/">Hilfe</a><a href="../datenschutz/">Datenschutz</a><a href="../impressum/">Impressum</a></nav>
+</div></footer>
+</body>
+</html>
