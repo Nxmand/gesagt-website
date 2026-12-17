@@ -24,7 +24,7 @@
 <h2>1. Verantwortlicher</h2>
 <p>Lenard Kaufmann<br>Eilenburger Straße 6<br>04425 Taucha<br>E-Mail: lenwood816@gmail.com</p>
 <h2>2. Kurz gesagt</h2>
-<p>Gesagt arbeitet auf deinem iPhone. Ohne Konto betreiben wir für dich keinen Server und speichern nichts von dir. Meldest du dich an, um die KI ohne eigenen Schlüssel zu nutzen, gilt Abschnitt 6: Dann laufen deine Texte über unseren Server in Frankfurt zu Claude in der EU und werden dort nicht gespeichert. Wir werten nicht aus, wie du die App nutzt. Es gibt keine Werbung und kein Tracking.</p>
+<p>Gesagt arbeitet auf deinem iPhone. Ohne Konto betreiben wir für dich keinen Server und speichern nichts von dir. Meldest du dich an, um die KI ohne eigenen Schlüssel zu nutzen, gilt Abschnitt 6: Dann laufen deine Texte über unseren Server in Frankfurt zu Claude von Anthropic in den USA; wir speichern sie nicht. Wir werten nicht aus, wie du die App nutzt. Es gibt keine Werbung und kein Tracking.</p>
 <h2>3. Was auf deinem iPhone bleibt</h2>
 <ul>
 <li><b>Tonaufnahmen</b> werden auf dem iPhone gespeichert und dort in Text umgewandelt (Spracherkennung von Apple, nur auf dem Gerät). Der Ton verlässt das iPhone nicht, außer du richtest eine Sicherung ein (Abschnitt 5).</li>
@@ -40,13 +40,14 @@
 <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (du nutzt die Funktion, die das erfordert).</p>
 <h2>5. Sicherung in iCloud Drive (optional)</h2>
 <p>Wählst du in den Einstellungen einen Ordner in iCloud Drive, kopiert die App Board, Verlauf, Tonaufnahmen und Bilder dorthin. Die Speicherung übernimmt Apple im Rahmen deines iCloud-Kontos. Empfehlung: in den iPhone-Einstellungen den „Erweiterten Datenschutz für iCloud“ einschalten, dann ist der Ordner Ende-zu-Ende verschlüsselt.</p>
-<h2>6. Konto und KI über den Gesagt-Server (EU)</h2>
-<p>Gilt nur, wenn du dich in der App anmeldest (Einstellungen → Mehrere Nutzer) und „KI über Gesagt-Server (EU)“ nutzt. In der Beta über TestFlight ist das der Normalfall.</p>
+<h2>6. Konto und KI über den Gesagt-Server</h2>
+<p>Gilt, wenn du dich in der App anmeldest (Einstellungen → Konto). In der Beta über TestFlight ist das der Normalfall.</p>
 <ul>
 <li><b>Konto:</b> Wir speichern deine E-Mail-Adresse und eine Konto-ID bei Supabase (Supabase Inc., Rechenzentrum Frankfurt am Main, EU). Die Anmeldung läuft per Code an deine E-Mail; den Versand übernimmt Google (Gmail, Google Ireland Ltd.).</li>
-<li><b>KI:</b> Bevor zum ersten Mal Text an die KI geht, fragt die App nach deiner Zustimmung. Danach schickt die App den Text der Aufnahme bzw. Karte an unsere Server-Funktion in Frankfurt. Sie leitet ihn an Claude von Anthropic weiter, betrieben von Amazon Web Services (Amazon Bedrock) ausschließlich in EU-Rechenzentren, und gibt die Antwort an dein iPhone zurück. Weder wir noch AWS speichern den Text oder die Antwort; Anthropic erhält die Daten nicht und sie werden nicht zum Training verwendet. Tonaufnahmen werden nie übertragen. Als „vertraulich“ markierte Karten gehen nie an die KI.</li>
+<li><b>KI:</b> Bevor zum ersten Mal Text an die KI geht, fragt die App nach deiner Zustimmung. Danach schickt die App den Text der Aufnahme bzw. Karte an unsere Server-Funktion in Frankfurt. Sie leitet ihn an die Claude-API von Anthropic (Anthropic PBC, San Francisco, USA) weiter und gibt die Antwort an dein iPhone zurück. Die Verarbeitung durch Anthropic findet in den USA statt. Wir speichern weder den Text noch die Antwort. Anthropic verwendet die Daten nicht zum Training und löscht sie nach spätestens 30 Tagen; nur Anfragen, die Anthropics Systeme als möglichen Missbrauch markieren, können länger aufbewahrt werden. Tonaufnahmen werden nie übertragen. Als „vertraulich“ markierte Karten gehen nie an die KI.</li>
 <li><b>Kontingent:</b> Je Person und Monat speichern wir nur die Zahl der KI-Anfragen und deren Kosten, damit das Kontingent eingehalten wird.</li>
-<li><b>Auftragsverarbeitung:</b> Mit Supabase und AWS bestehen Verträge zur Auftragsverarbeitung (Art. 28 DSGVO).</li>
+<li><b>Auftragsverarbeitung:</b> Mit Supabase und Anthropic bestehen Verträge zur Auftragsverarbeitung (Art. 28 DSGVO).</li>
+<li><b>Übermittlung in die USA:</b> Für die KI gehen Texte an Anthropic in den USA. Grundlage sind die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO) im Auftragsverarbeitungsvertrag von Anthropic: <a href="https://www.anthropic.com/legal/data-processing-addendum">anthropic.com/legal/data-processing-addendum</a>. In den USA können Behörden unter Umständen auf Daten zugreifen, ohne dass du dich so wehren kannst wie in der EU.</li>
 <li><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion) und deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du jederzeit unter Einstellungen → KI widerrufen kannst.</li>
 <li><b>Löschen:</b> Unter Einstellungen → Konto → „Konto löschen“ löschst du dein Konto sofort und endgültig: E-Mail-Adresse, Profil, Verbrauchszahlen und Bereiche, die du mit niemandem teilst. Gemeinsame Bereiche bleiben für die anderen Mitglieder erhalten, dein Name wird dort entfernt. Alternativ genügt eine Nachricht an lenwood816@gmail.com.</li>
 <li><b>Beta über TestFlight:</b> Apple stellt uns Gerätetyp, iOS-Version, Absturzberichte und dein Feedback samt Bildschirmfotos zur Verfügung, wenn du sie über TestFlight sendest.</li>
@@ -55,7 +56,7 @@
 <h2>7. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Ohne Konto speichern wir selbst keine Daten von dir; du löschst alles, indem du die App löschst und gegebenenfalls den Sicherungsordner in iCloud Drive entfernst. Mit Konto löschst du deine Daten bei uns über „Konto löschen“ (Abschnitt 6). Für Daten bei Anthropic oder Trello wende dich an diese Anbieter.</p>
 <h2>8. Änderungen</h2>
-<p>Ändert sich, was die App mit Daten macht, passen wir diese Erklärung an. Stand: 15.12.2026</p>
+<p>Ändert sich, was die App mit Daten macht, passen wir diese Erklärung an. Stand: 17.12.2026</p>
 </div></main>
 <footer><div class="in">
   <span>© 2026 Gesagt</span>
